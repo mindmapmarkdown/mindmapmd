@@ -176,6 +176,32 @@ test('S-6 · a first item beyond nine digits is rejected', () => {
   assert.throws(() => project(root([], [item('a', 1_000_000_000, '.')])), /S-6/)
 })
 
+// The message named the list by its path, and a list whose parent is the root
+// has an empty path — so it read `an ordered list at  starts at`, two spaces
+// with nothing between them. The test above had covered this exact tree since
+// it was written and never saw it, because `/S-6/` matches a sentence with a
+// hole in it as readily as one without.
+//
+// Found while re-measuring RFC 0110, whose `X-4` asks an implementation to
+// refuse exactly this tree: re-rooting the second item of `999999999. a` /
+// `1. b` is how an application reaches it. Lifting a document never does —
+// see the note in tree.js — so the whole message is only ever read by someone
+// holding a hand-built or re-rooted tree, which is the reader least able to
+// guess what the gap was meant to say.
+test('S-6 · the message names the root rather than nothing', () => {
+  const reRooted = root([], [item('b', 1_000_000_000, '.')])
+  assert.deepEqual(problems(reRooted), [
+    'S-6: an ordered list at the root starts at 1000000000, which no marker can carry',
+  ])
+})
+
+test('S-6 · a list deeper than the root is still named by its path', () => {
+  const t = root([], [node('section', 'A', [], [item('b', 1_000_000_000, '.')])])
+  assert.deepEqual(problems(t), [
+    'S-6: an ordered list at /0 starts at 1000000000, which no marker can carry',
+  ])
+})
+
 test('S-6 · ordinal without delimiter, or on a section, is rejected', () => {
   const half = node('item', 'a')
   half.ordinal = 1
