@@ -183,7 +183,23 @@ export function structuralProblems(tree) {
       for (const [g, group] of groups.entries()) {
         const first = group[0]
         if (first.ordinal !== undefined && first.ordinal > MAX_ORDINAL) {
-          found.push(`S-6: an ordered list at ${path} starts at ${first.ordinal}, which no marker can carry`)
+          // `path || 'the root'`, as the S-5 message below does: a list whose
+          // parent is the root has an empty path, and naming it with nothing
+          // left two spaces in the middle of the sentence.
+          //
+          // Lifting a document cannot reach this message at all. L-12 makes an
+          // item's ordinal the start number plus its position, so the items of
+          // one lifted list are consecutive and listsOf keeps them in one
+          // group; a group therefore begins only where the source begins a
+          // list, and a start number comes from a marker CommonMark caps at
+          // nine digits. Only a *later* item can pass the bound, and S-6 does
+          // not bound those. A hand-built tree reaches it, and so does
+          // re-rooting a later item — which is what RFC 0110's X-4 asks an
+          // implementation to refuse, and is where the empty path was found.
+          found.push(
+            `S-6: an ordered list at ${path || 'the root'} starts at ${first.ordinal}, ` +
+              `which no marker can carry`,
+          )
         }
         if (g > 0 && restarts(groups[g - 1], group)) {
           const d = deepestLast(groups[g - 1][groups[g - 1].length - 1])
