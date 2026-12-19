@@ -44,6 +44,29 @@ node --test test/*.test.js
 | Tree round-trip — project, lift back, compare | **54 / 54** |
 | Byte identity, where the example is canonical | **39 / 39** |
 | Idempotence — the second round-trip is byte-stable | **pass** |
+| Rejection — a document L-15 gives no tree | **2 / 2** |
+| Rejection — a tree S-3 refuses, and does not project | **9 / 9** |
+
+**The eleven rejection cases are pinned separately, and are not part of the
+claim above.** They say the half of conformance an example cannot: that an input
+has *no* tree. [RFC
+0114](https://github.com/mindmapmarkdown/spec/blob/main/rfcs/0114-rejection-examples.md)
+added them to `spec.md` after `v0.1.1` was tagged, so reaching them by re-pinning
+`examples.json` would mean the claim *Mindmap Markdown 0.1.1, level L1* was no
+longer made against the suite attached to that release — which is the one thing
+[`VERSIONING.md` §4](https://github.com/mindmapmarkdown/spec/blob/main/VERSIONING.md)
+requires of it. So the unreleased suite is vendored beside the released one, in
+`test/fixtures/examples-unreleased.json`, pinned by
+[`test/fixtures/UNRELEASED_FROM.txt`](test/fixtures/UNRELEASED_FROM.txt), and
+only its rejection cases are read. Both pins move to the tag at the next
+release, and the second fixture goes away.
+
+One of the eleven is worth naming. A `section` label holding a line feed is
+written in the suite for `S-8` and is refused here through `S-7` — a correct
+verdict reached through a rule §2.4 reads later. The suite documents its rule
+labels as a record of what a refusal was observed to report rather than as a
+requirement, so the tests print that divergence and assert nothing about it: a
+case is satisfied by refusing the input, whatever rule is named.
 
 **39 of the 54 examples are canonical**, so byte identity is tested on those
 thirty-nine and nowhere else. The other fifteen are deliberately non-canonical

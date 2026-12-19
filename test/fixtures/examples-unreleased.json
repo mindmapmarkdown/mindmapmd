@@ -1,0 +1,1843 @@
+{
+  "_comment": "GENERATED FILE — DO NOT EDIT. Extracted from spec.md by tools/extract-examples.mjs. Edit the example in spec.md and regenerate; a hand-edit here changes the conformance suite without changing the specification, and the two silently disagree. See CONTRIBUTING.md §6.",
+  "source": "spec.md",
+  "examples": [
+    {
+      "example": 1,
+      "section": "2.1",
+      "heading": "Node kind",
+      "start_line": 453,
+      "end_line": 461,
+      "markdown": "# Project\n\n## Install\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Project",
+            "content": [],
+            "children": [
+              {
+                "kind": "section",
+                "label": "Install",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 2,
+      "section": "2.1",
+      "heading": "Node kind",
+      "start_line": 465,
+      "end_line": 472,
+      "markdown": "- Project\n  - Install\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "Project",
+            "content": [],
+            "children": [
+              {
+                "kind": "item",
+                "label": "Install",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 3,
+      "section": "2.1",
+      "heading": "Node kind",
+      "start_line": 480,
+      "end_line": 490,
+      "markdown": "# Install\n\n- npm\n- pnpm\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Install",
+            "content": [],
+            "children": [
+              {
+                "kind": "item",
+                "label": "npm",
+                "content": [],
+                "children": []
+              },
+              {
+                "kind": "item",
+                "label": "pnpm",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 4,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 727,
+      "end_line": 736,
+      "markdown": "# Install\n\nNode.js 20 or later.\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Install",
+            "content": [
+              {
+                "block": "paragraph",
+                "source": "Node.js 20 or later."
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 5,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 742,
+      "end_line": 751,
+      "markdown": "-\n\n  > q\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "",
+            "content": [
+              {
+                "block": "block_quote",
+                "source": "> q"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 6,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 756,
+      "end_line": 765,
+      "markdown": "-\n\n  ---\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "",
+            "content": [
+              {
+                "block": "thematic_break",
+                "source": "---"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 7,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 770,
+      "end_line": 777,
+      "markdown": "Some prose.\n\n# A\n",
+      "tree": {
+        "content": [
+          {
+            "block": "paragraph",
+            "source": "Some prose."
+          }
+        ],
+        "children": [
+          {
+            "kind": "section",
+            "label": "A",
+            "content": [],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 8,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 783,
+      "end_line": 793,
+      "markdown": "Install\n=======\n\nRequirements\n------------\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Install",
+            "content": [],
+            "children": [
+              {
+                "kind": "section",
+                "label": "Requirements",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 9,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 799,
+      "end_line": 809,
+      "markdown": "---\ntitle: Deploy\n---\n\n# Preparation\n",
+      "tree": {
+        "content": [
+          {
+            "block": "front_matter",
+            "source": "---\ntitle: Deploy\n---"
+          }
+        ],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Preparation",
+            "content": [],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 10,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 816,
+      "end_line": 823,
+      "markdown": "---\n\n# A\n",
+      "tree": {
+        "content": [
+          {
+            "block": "thematic_break",
+            "source": "---"
+          }
+        ],
+        "children": [
+          {
+            "kind": "section",
+            "label": "A",
+            "content": [],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 11,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 829,
+      "end_line": 844,
+      "markdown": "---\n\nA note that opens with a rule.\n\n---\n\nMore text.\n",
+      "tree": {
+        "content": [
+          {
+            "block": "thematic_break",
+            "source": "---"
+          },
+          {
+            "block": "paragraph",
+            "source": "A note that opens with a rule."
+          },
+          {
+            "block": "thematic_break",
+            "source": "---"
+          },
+          {
+            "block": "paragraph",
+            "source": "More text."
+          }
+        ],
+        "children": []
+      }
+    },
+    {
+      "example": 12,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 849,
+      "end_line": 860,
+      "markdown": "---\ntitle: A note\n---\n\n# Heading\n",
+      "tree": {
+        "content": [
+          {
+            "block": "front_matter",
+            "source": "---\ntitle: A note\n---"
+          }
+        ],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Heading",
+            "content": [],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 13,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 865,
+      "end_line": 880,
+      "markdown": "# Install\n\n> Requires Node 20.\n\n```bash\nnpm i\n```\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Install",
+            "content": [
+              {
+                "block": "block_quote",
+                "source": "> Requires Node 20."
+              },
+              {
+                "block": "code_block",
+                "source": "```bash\nnpm i\n```"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 14,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 886,
+      "end_line": 895,
+      "markdown": "# Build\n\n    make all\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Build",
+            "content": [
+              {
+                "block": "code_block",
+                "source": "```\nmake all\n```"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 15,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 899,
+      "end_line": 910,
+      "markdown": "# Run\n\n~~~py\nprint(1)\n~~~\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Run",
+            "content": [
+              {
+                "block": "code_block",
+                "source": "```py\nprint(1)\n```"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 16,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 917,
+      "end_line": 933,
+      "markdown": "- Install\n\n  Run this\n  from the root:\n\n  ```sh\n  npm i\n  ```\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "Install",
+            "content": [
+              {
+                "block": "paragraph",
+                "source": "Run this\nfrom the root:"
+              },
+              {
+                "block": "code_block",
+                "source": "```sh\nnpm i\n```"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 17,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 941,
+      "end_line": 946,
+      "markdown": "  cont\n    - n3\n",
+      "tree": {
+        "content": [
+          {
+            "block": "paragraph",
+            "source": "cont\n    - n3"
+          }
+        ],
+        "children": []
+      }
+    },
+    {
+      "example": 18,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 957,
+      "end_line": 967,
+      "markdown": "- a\n> q\n> r\n    - n3\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "a",
+            "content": [
+              {
+                "block": "block_quote",
+                "source": "> q\n> r\n    - n3"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 19,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 972,
+      "end_line": 984,
+      "markdown": "# Patch\n\n```diff\n-old  \n+new\n```\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Patch",
+            "content": [
+              {
+                "block": "code_block",
+                "source": "```diff\n-old  \n+new\n```"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 20,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 990,
+      "end_line": 1003,
+      "markdown": "# Platforms\n\n| Platform | Status |\n|---|---|\n| Linux | ok |\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Platforms",
+            "content": [
+              {
+                "block": "paragraph",
+                "source": "| Platform | Status |\n|---|---|\n| Linux | ok |"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 21,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1009,
+      "end_line": 1019,
+      "markdown": "# Note\n\nfirst line  \nsecond line\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Note",
+            "content": [
+              {
+                "block": "paragraph",
+                "source": "first line\\\nsecond line"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 22,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1023,
+      "end_line": 1033,
+      "markdown": "# Note\n\nfirst line\\\nsecond line\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Note",
+            "content": [
+              {
+                "block": "paragraph",
+                "source": "first line\\\nsecond line"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 23,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1040,
+      "end_line": 1049,
+      "markdown": "# Note\n\npara  \n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Note",
+            "content": [
+              {
+                "block": "paragraph",
+                "source": "para"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 24,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1055,
+      "end_line": 1067,
+      "markdown": "[x]: https://example.com\n\n# Guide\n\nSee [the guide][x].\n",
+      "tree": {
+        "content": [
+          {
+            "block": "link_reference_definition",
+            "source": "[x]: https://example.com"
+          }
+        ],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Guide",
+            "content": [
+              {
+                "block": "paragraph",
+                "source": "See [the guide][x]."
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 25,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1072,
+      "end_line": 1084,
+      "markdown": "# Guide\n\nText.\n\n[x]: https://example.com\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Guide",
+            "content": [
+              {
+                "block": "paragraph",
+                "source": "Text."
+              },
+              {
+                "block": "link_reference_definition",
+                "source": "[x]: https://example.com"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 26,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1089,
+      "end_line": 1101,
+      "markdown": "- a\n\n  [x]: https://example.com\n\n- b\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "a",
+            "content": [
+              {
+                "block": "link_reference_definition",
+                "source": "[x]: https://example.com"
+              }
+            ],
+            "children": []
+          },
+          {
+            "kind": "item",
+            "label": "b",
+            "content": [],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 27,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1110,
+      "end_line": 1121,
+      "markdown": "-\n  [x]: /x\n\n  - b\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "",
+            "content": [
+              {
+                "block": "link_reference_definition",
+                "source": "[x]: /x"
+              }
+            ],
+            "children": [
+              {
+                "kind": "item",
+                "label": "b",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 28,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1126,
+      "end_line": 1135,
+      "markdown": "-\n\n  [x]: /x\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "",
+            "content": [
+              {
+                "block": "link_reference_definition",
+                "source": "[x]: /x"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 29,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1140,
+      "end_line": 1152,
+      "markdown": "- a\n\n  [x]: /x\n\n  - b\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "a",
+            "content": [
+              {
+                "block": "link_reference_definition",
+                "source": "[x]: /x"
+              }
+            ],
+            "children": [
+              {
+                "kind": "item",
+                "label": "b",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 30,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1156,
+      "end_line": 1168,
+      "markdown": "# Setup\n\n1. Install\n2. Configure\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Setup",
+            "content": [],
+            "children": [
+              {
+                "kind": "item",
+                "label": "Install",
+                "ordinal": 1,
+                "delimiter": ".",
+                "content": [],
+                "children": []
+              },
+              {
+                "kind": "item",
+                "label": "Configure",
+                "ordinal": 2,
+                "delimiter": ".",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 31,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1172,
+      "end_line": 1184,
+      "markdown": "# Steps\n\n3. Test\n4. Ship\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Steps",
+            "content": [],
+            "children": [
+              {
+                "kind": "item",
+                "label": "Test",
+                "ordinal": 3,
+                "delimiter": ".",
+                "content": [],
+                "children": []
+              },
+              {
+                "kind": "item",
+                "label": "Ship",
+                "ordinal": 4,
+                "delimiter": ".",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 32,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1190,
+      "end_line": 1205,
+      "markdown": "# Steps\n\n1. One\n1. Two\n1. Three\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Steps",
+            "content": [],
+            "children": [
+              {
+                "kind": "item",
+                "label": "One",
+                "ordinal": 1,
+                "delimiter": ".",
+                "content": [],
+                "children": []
+              },
+              {
+                "kind": "item",
+                "label": "Two",
+                "ordinal": 2,
+                "delimiter": ".",
+                "content": [],
+                "children": []
+              },
+              {
+                "kind": "item",
+                "label": "Three",
+                "ordinal": 3,
+                "delimiter": ".",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 33,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1209,
+      "end_line": 1221,
+      "markdown": "# Steps\n\n1) One\n2) Two\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Steps",
+            "content": [],
+            "children": [
+              {
+                "kind": "item",
+                "label": "One",
+                "ordinal": 1,
+                "delimiter": ")",
+                "content": [],
+                "children": []
+              },
+              {
+                "kind": "item",
+                "label": "Two",
+                "ordinal": 2,
+                "delimiter": ")",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 34,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1226,
+      "end_line": 1240,
+      "markdown": "# Log\n\n- 2026. 1. 15. 10:00\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Log",
+            "content": [],
+            "children": [
+              {
+                "kind": "item",
+                "label": "",
+                "content": [],
+                "children": [
+                  {
+                    "kind": "item",
+                    "label": "",
+                    "ordinal": 2026,
+                    "delimiter": ".",
+                    "content": [],
+                    "children": [
+                      {
+                        "kind": "item",
+                        "label": "",
+                        "ordinal": 1,
+                        "delimiter": ".",
+                        "content": [],
+                        "children": [
+                          {
+                            "kind": "item",
+                            "label": "10:00",
+                            "ordinal": 15,
+                            "delimiter": ".",
+                            "content": [],
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 35,
+      "section": "2.2",
+      "heading": "What becomes a node",
+      "start_line": 1253,
+      "end_line": 1262,
+      "markdown": "# Links\n\n- [How to install](https://example.com/)\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Links",
+            "content": [],
+            "children": [
+              {
+                "kind": "item",
+                "label": "[How to install](https://example.com/)",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 36,
+      "section": "2.3",
+      "heading": "Depth, and heading levels",
+      "start_line": 1352,
+      "end_line": 1360,
+      "markdown": "# A\n\n### B\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "A",
+            "content": [],
+            "children": [
+              {
+                "kind": "section",
+                "label": "B",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 37,
+      "section": "2.3",
+      "heading": "Depth, and heading levels",
+      "start_line": 1369,
+      "end_line": 1380,
+      "markdown": "# A\n\n## B\n\n# C\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "A",
+            "content": [],
+            "children": [
+              {
+                "kind": "section",
+                "label": "B",
+                "content": [],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "section",
+            "label": "C",
+            "content": [],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 38,
+      "section": "2.3",
+      "heading": "Depth, and heading levels",
+      "start_line": 1385,
+      "end_line": 1397,
+      "markdown": "# Menu\n\n- Drinks\n  - Tea\n    - Green\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Menu",
+            "content": [],
+            "children": [
+              {
+                "kind": "item",
+                "label": "Drinks",
+                "content": [],
+                "children": [
+                  {
+                    "kind": "item",
+                    "label": "Tea",
+                    "content": [],
+                    "children": [
+                      {
+                        "kind": "item",
+                        "label": "Green",
+                        "content": [],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 39,
+      "section": "2.5.2",
+      "heading": "Projection worked through",
+      "start_line": 1813,
+      "end_line": 1820,
+      "markdown": "# A\n## B\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "A",
+            "content": [],
+            "children": [
+              {
+                "kind": "section",
+                "label": "B",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 40,
+      "section": "2.5.2",
+      "heading": "Projection worked through",
+      "start_line": 1833,
+      "end_line": 1845,
+      "markdown": "- Setup\n\n  Run the installer.\n\n- Verify\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "Setup",
+            "content": [
+              {
+                "block": "paragraph",
+                "source": "Run the installer."
+              }
+            ],
+            "children": []
+          },
+          {
+            "kind": "item",
+            "label": "Verify",
+            "content": [],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 41,
+      "section": "2.5.2",
+      "heading": "Projection worked through",
+      "start_line": 1851,
+      "end_line": 1859,
+      "markdown": "- a\n\n  -\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "a",
+            "content": [],
+            "children": [
+              {
+                "kind": "item",
+                "label": "",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 42,
+      "section": "2.5.2",
+      "heading": "Projection worked through",
+      "start_line": 1865,
+      "end_line": 1878,
+      "markdown": "10. a\n\n11.\n\n   > q\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "a",
+            "ordinal": 10,
+            "delimiter": ".",
+            "content": [],
+            "children": []
+          },
+          {
+            "kind": "item",
+            "label": "",
+            "ordinal": 11,
+            "delimiter": ".",
+            "content": [
+              {
+                "block": "block_quote",
+                "source": "> q"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 43,
+      "section": "2.5.2",
+      "heading": "Projection worked through",
+      "start_line": 1883,
+      "end_line": 1892,
+      "markdown": "10. a\n\n    > q\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "a",
+            "ordinal": 10,
+            "delimiter": ".",
+            "content": [
+              {
+                "block": "block_quote",
+                "source": "> q"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 44,
+      "section": "2.5.2",
+      "heading": "Projection worked through",
+      "start_line": 1897,
+      "end_line": 1913,
+      "markdown": "# Steps\n\n9. Prepare\n   - Back up\n10. Deploy\n    - Swap\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Steps",
+            "content": [],
+            "children": [
+              {
+                "kind": "item",
+                "label": "Prepare",
+                "ordinal": 9,
+                "delimiter": ".",
+                "content": [],
+                "children": [
+                  {
+                    "kind": "item",
+                    "label": "Back up",
+                    "content": [],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "item",
+                "label": "Deploy",
+                "ordinal": 10,
+                "delimiter": ".",
+                "content": [],
+                "children": [
+                  {
+                    "kind": "item",
+                    "label": "Swap",
+                    "content": [],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 45,
+      "section": "2.5.2",
+      "heading": "Projection worked through",
+      "start_line": 1919,
+      "end_line": 1932,
+      "markdown": "1. Overview\n\nOverview text.\n\n2. Detail\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "Overview",
+            "ordinal": 1,
+            "delimiter": ".",
+            "content": [
+              {
+                "block": "paragraph",
+                "source": "Overview text."
+              }
+            ],
+            "children": []
+          },
+          {
+            "kind": "item",
+            "label": "Detail",
+            "ordinal": 2,
+            "delimiter": ".",
+            "content": [],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 46,
+      "section": "2.5.2",
+      "heading": "Projection worked through",
+      "start_line": 1938,
+      "end_line": 1960,
+      "markdown": "# Rollout\n\n1. Build\n2. Verify\n\nThen, on each server:\n\n1. Stop\n2. Swap\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Rollout",
+            "content": [],
+            "children": [
+              {
+                "kind": "item",
+                "label": "Build",
+                "ordinal": 1,
+                "delimiter": ".",
+                "content": [],
+                "children": []
+              },
+              {
+                "kind": "item",
+                "label": "Verify",
+                "ordinal": 2,
+                "delimiter": ".",
+                "content": [
+                  {
+                    "block": "paragraph",
+                    "source": "Then, on each server:"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "kind": "item",
+                "label": "Stop",
+                "ordinal": 1,
+                "delimiter": ".",
+                "content": [],
+                "children": []
+              },
+              {
+                "kind": "item",
+                "label": "Swap",
+                "ordinal": 2,
+                "delimiter": ".",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 47,
+      "section": "2.5.2",
+      "heading": "Projection worked through",
+      "start_line": 1972,
+      "end_line": 1987,
+      "markdown": "# Install\n\nNode.js 20 or later.\n\n## Requirements\n\n- git\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Install",
+            "content": [
+              {
+                "block": "paragraph",
+                "source": "Node.js 20 or later."
+              }
+            ],
+            "children": [
+              {
+                "kind": "section",
+                "label": "Requirements",
+                "content": [],
+                "children": [
+                  {
+                    "kind": "item",
+                    "label": "git",
+                    "content": [],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 48,
+      "section": "2.6",
+      "heading": "The tree encoding used by examples",
+      "start_line": 2161,
+      "end_line": 2169,
+      "markdown": "# Guide\n\n## **Fast** start\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Guide",
+            "content": [],
+            "children": [
+              {
+                "kind": "section",
+                "label": "**Fast** start",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 49,
+      "section": "2.6",
+      "heading": "The tree encoding used by examples",
+      "start_line": 2176,
+      "end_line": 2183,
+      "markdown": "Head\nmore\n===\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "Head more",
+            "content": [],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 50,
+      "section": "2.6",
+      "heading": "The tree encoding used by examples",
+      "start_line": 2188,
+      "end_line": 2196,
+      "markdown": "- x\n  - a\n    b\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "x",
+            "content": [],
+            "children": [
+              {
+                "kind": "item",
+                "label": "a b",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 51,
+      "section": "2.6",
+      "heading": "The tree encoding used by examples",
+      "start_line": 2203,
+      "end_line": 2209,
+      "markdown": "- a\n\tb\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "a   b",
+            "content": [],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 52,
+      "section": "2.6",
+      "heading": "The tree encoding used by examples",
+      "start_line": 2219,
+      "end_line": 2225,
+      "markdown": "- a\\\n  b\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "a\\\nb",
+            "content": [],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "example": 53,
+      "section": "2.6",
+      "heading": "The tree encoding used by examples",
+      "start_line": 2227,
+      "end_line": 2235,
+      "markdown": "- x\n  - a\\\n    b\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "x",
+            "content": [],
+            "children": [
+              {
+                "kind": "item",
+                "label": "a\\\nb",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "example": 54,
+      "section": "2.6",
+      "heading": "The tree encoding used by examples",
+      "start_line": 2242,
+      "end_line": 2247,
+      "markdown": "# café\n",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "café",
+            "content": [],
+            "children": []
+          }
+        ]
+      }
+    }
+  ],
+  "rejections": [
+    {
+      "rejection": 1,
+      "section": "2.4",
+      "heading": "Well-formed trees",
+      "start_line": 1406,
+      "end_line": 1412,
+      "kind": "document",
+      "markdown": "- a\n\n  # h\n",
+      "rules": [
+        "S-1"
+      ]
+    },
+    {
+      "rejection": 2,
+      "section": "2.4",
+      "heading": "Well-formed trees",
+      "start_line": 1417,
+      "end_line": 1423,
+      "kind": "tree",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "a",
+            "content": [],
+            "children": [
+              {
+                "kind": "section",
+                "label": "h",
+                "content": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      "rules": [
+        "S-1"
+      ]
+    },
+    {
+      "rejection": 3,
+      "section": "2.4",
+      "heading": "Well-formed trees",
+      "start_line": 1430,
+      "end_line": 1442,
+      "kind": "tree",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "a",
+            "content": [],
+            "children": [
+              {
+                "kind": "section",
+                "label": "b",
+                "content": [],
+                "children": [
+                  {
+                    "kind": "section",
+                    "label": "c",
+                    "content": [],
+                    "children": [
+                      {
+                        "kind": "section",
+                        "label": "d",
+                        "content": [],
+                        "children": [
+                          {
+                            "kind": "section",
+                            "label": "e",
+                            "content": [],
+                            "children": [
+                              {
+                                "kind": "section",
+                                "label": "f",
+                                "content": [],
+                                "children": [
+                                  {
+                                    "kind": "section",
+                                    "label": "g",
+                                    "content": [],
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "rules": [
+        "S-2"
+      ]
+    },
+    {
+      "rejection": 4,
+      "section": "2.4",
+      "heading": "Well-formed trees",
+      "start_line": 1451,
+      "end_line": 1457,
+      "kind": "tree",
+      "tree": {
+        "content": [
+          {
+            "block": "paragraph",
+            "source": "a"
+          },
+          {
+            "block": "front_matter",
+            "source": "---\ntitle: x\n---"
+          }
+        ],
+        "children": []
+      },
+      "rules": [
+        "S-4"
+      ]
+    },
+    {
+      "rejection": 5,
+      "section": "2.4",
+      "heading": "Well-formed trees",
+      "start_line": 1468,
+      "end_line": 1476,
+      "kind": "tree",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "a",
+            "ordinal": 1,
+            "delimiter": ".",
+            "content": [],
+            "children": []
+          },
+          {
+            "kind": "item",
+            "label": "b",
+            "ordinal": 5,
+            "delimiter": ".",
+            "content": [],
+            "children": []
+          }
+        ]
+      },
+      "rules": [
+        "S-5"
+      ]
+    },
+    {
+      "rejection": 6,
+      "section": "2.4",
+      "heading": "Well-formed trees",
+      "start_line": 1486,
+      "end_line": 1491,
+      "kind": "tree",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "a",
+            "ordinal": 1,
+            "content": [],
+            "children": []
+          }
+        ]
+      },
+      "rules": [
+        "S-6"
+      ]
+    },
+    {
+      "rejection": 7,
+      "section": "2.4",
+      "heading": "Well-formed trees",
+      "start_line": 1496,
+      "end_line": 1502,
+      "kind": "tree",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "a",
+            "ordinal": 1000000000,
+            "delimiter": ".",
+            "content": [],
+            "children": []
+          }
+        ]
+      },
+      "rules": [
+        "S-6"
+      ]
+    },
+    {
+      "rejection": 8,
+      "section": "2.4",
+      "heading": "Well-formed trees",
+      "start_line": 1509,
+      "end_line": 1514,
+      "kind": "tree",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "1. Install",
+            "content": [],
+            "children": []
+          }
+        ]
+      },
+      "rules": [
+        "S-7"
+      ]
+    },
+    {
+      "rejection": 9,
+      "section": "2.4",
+      "heading": "Well-formed trees",
+      "start_line": 1519,
+      "end_line": 1524,
+      "kind": "tree",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "item",
+            "label": "---",
+            "content": [],
+            "children": []
+          }
+        ]
+      },
+      "rules": [
+        "S-7"
+      ]
+    },
+    {
+      "rejection": 10,
+      "section": "2.4",
+      "heading": "Well-formed trees",
+      "start_line": 1532,
+      "end_line": 1538,
+      "kind": "document",
+      "markdown": "a  \nb\n===\n",
+      "rules": [
+        "S-8"
+      ]
+    },
+    {
+      "rejection": 11,
+      "section": "2.4",
+      "heading": "Well-formed trees",
+      "start_line": 1546,
+      "end_line": 1551,
+      "kind": "tree",
+      "tree": {
+        "content": [],
+        "children": [
+          {
+            "kind": "section",
+            "label": "a\nb",
+            "content": [],
+            "children": []
+          }
+        ]
+      },
+      "rules": [
+        "S-8"
+      ]
+    }
+  ]
+}
