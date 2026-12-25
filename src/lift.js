@@ -229,6 +229,19 @@ function linesOf(n, lines, pad = 0) {
 }
 
 /**
+ * §1.3, as RFC 0130 settled it — **whitespace** is a space (U+0020) or a tab
+ * (U+0009), and no other character. Every trim the rules call for is this one.
+ *
+ * `String.prototype.trim()` is wider than both the specification and the rule
+ * CommonMark states for a paragraph's and a heading's raw content — *"removing
+ * initial and final spaces or tabs"*. It removes the whole `Zs` category and
+ * U+FEFF too, so a label written with U+00A0 at either end lost it, silently
+ * and in both directions, while a content block one line away kept the same
+ * character: `trimLines` below is already narrow (mindmapmd#34).
+ */
+const trimWhitespace = (text) => text.replace(/^[ \t]+/, '').replace(/[ \t]+$/, '')
+
+/**
  * L-11, added by RFC 0038 Part 2 — a code block, fenced or indented, is
  * recorded in the one form P-5 permits.
  *
@@ -245,7 +258,7 @@ function codeSourceOf(n, lines) {
     // The info string as written, not CommonMark's unescaped `info`: an escape or
     // an entity in it is part of what the author wrote.
     const first = lines[n.sourcepos[0][0] - 1].slice(n.sourcepos[0][1] - 1)
-    info = first.replace(/^ *(`{3,}|~{3,})/, '').trim()
+    info = trimWhitespace(first.replace(/^ *(`{3,}|~{3,})/, ''))
   }
   const char = info.includes('`') ? '~' : '`'
   const runs = content.match(char === '`' ? /`+/g : /~+/g) ?? []
@@ -266,8 +279,30 @@ function codeSourceOf(n, lines) {
  * a paragraph is inline content — and an entry for it would record a `source`
  * that is the definition, which is not a paragraph. So it is not a block, it
  * takes no label, and it produces no content entry.
+ *
+ * **But an empty paragraph is not always that one.** commonmark.js parses a
+ * paragraph's inlines out of `_string_content.trim()` (`inlines.js:983`), and
+ * that trim is JavaScript's, so a paragraph holding nothing but U+00A0 — content
+ * by §1.3, which no rule removes — arrives here with no children too, and the
+ * two cannot be told apart from the node. The document tells them apart: a link
+ * reference definition is `[label]: destination` and can never be made only of
+ * characters `trim()` removes, so a raw source that is **non-empty and trims to
+ * nothing** is a paragraph commonmark emptied, not a definition that emptied a
+ * paragraph. It is a block, it takes its label, and its source is what was
+ * written (mindmapmd#34 cause 2).
+ *
+ * Without this, `- ` U+00A0 was refused outright: the line went uncovered, and
+ * `definitionRuns` read the text after the marker as a definition, so the item
+ * recorded a definition whose source is one non-breaking space, which projects
+ * back to nothing and fails `S-7`.
  */
-const isBlock = (n) => !(n.type === 'paragraph' && n.firstChild === null)
+const emptiedByTrim = (n, lines) => {
+  const raw = rawSourceOf(n, lines)
+  return raw !== '' && raw.trim() === ''
+}
+
+const isBlock = (n, lines) =>
+  !(n.type === 'paragraph' && n.firstChild === null) || emptiedByTrim(n, lines)
 
 /**
  * E-10 (RFC 0057 Part 2, spec#59) — no line of a recorded string ends in
@@ -383,15 +418,12 @@ function labelOf(n, lines) {
   // the line break before the underline, and the underline would join the
   // label.
   const text = rawSourceOf(n, lines)
-  if (n.type !== 'heading') return softBreaks(text.trim())
+  if (n.type !== 'heading') return softBreaks(trimWhitespace(text))
   if (!ATX_OPENER.test(text)) {
-    return softBreaks(text.replace(/\n[ ]{0,3}(=+|-+)[ \t]*$/, '').trim())
+    return softBreaks(trimWhitespace(text.replace(/\n[ ]{0,3}(=+|-+)[ \t]*$/, '')))
   }
   return softBreaks(
-    text
-      .replace(ATX_OPENER, '')
-      .replace(/(^|[ \t])#+[ \t]*$/, '')
-      .trim(),
+    trimWhitespace(text.replace(ATX_OPENER, '').replace(/(^|[ \t])#+[ \t]*$/, '')),
   )
 }
 
@@ -419,7 +451,7 @@ function definitionRuns(doc, lines) {
   const walk = (n) => {
     for (let c = n.firstChild; c; c = c.next) {
       if (!c.sourcepos) continue
-      if (!isBlock(c)) {
+      if (!isBlock(c, lines)) {
         // An empty paragraph is not a block (see `isBlock`), and the lines its
         // sourcepos spans are the definition that emptied it. Covering them
         // would hide the definition from this walk, which is what made
@@ -608,7 +640,7 @@ export function liftRaw(markdown) {
       let labelled = false
       for (let b = li.firstChild; b; b = b.next) {
         definitionsBefore(b.sourcepos[0][0])
-        if (!isBlock(b)) continue
+        if (!isBlock(b, lines)) continue
         if (b.type === 'list') {
           items(b, item, true) // L-7 — depth is nesting within the list
           continue
@@ -650,7 +682,7 @@ export function liftRaw(markdown) {
 
   for (let b = doc.firstChild; b; b = b.next) {
     definitionsBefore(b.sourcepos[0][0])
-    if (!isBlock(b)) continue
+    if (!isBlock(b, lines)) continue
     if (b.type === 'heading') {
       // L-5 — a heading at or below the open section's level closes it
       while (open.length && open[open.length - 1].level >= b.level) open.pop()
