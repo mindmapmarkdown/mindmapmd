@@ -5,16 +5,14 @@
 // requires an L1 implementation to assign no tree; a `kind: "tree"` case is a
 // tree that S-3 requires an implementation to reject and not to project.
 //
-// **Why this reads a second fixture.** `examples.json` and EXAMPLES_FROM.txt are
-// pinned to the release the README's claim names — *Mindmap Markdown 0.1.1,
-// level L1* — because VERSIONING.md §4 requires a claim to name a release and
-// the suite it is checked against is the one attached to that release. The
-// rejection cases are not in v0.1.1; they landed on spec main after it. Re-
-// pinning the released fixture to reach them would make the README's claim
-// false, so the unreleased suite is vendored separately, pinned by
-// UNRELEASED_FROM.txt, and only its `rejections` array is read here. Nothing in
-// this file enters the 0.1.1 claim. When the next release ships, both pins move
-// to the tag and this fixture and its pin file are deleted.
+// **It reads the same fixture as the conformance suite.** The eleven cases are
+// in 0.2.0 — the release the README's claim names — so `examples.json` reaches
+// them, and the `rejections` array is read from there. Until that tag they were
+// vendored in a fixture of their own, because reaching them through the
+// released suite would have re-pinned it and left the claim *Mindmap Markdown
+// 0.1.1, level L1* made against a suite that release never carried, which is
+// the one thing VERSIONING.md §4 requires of a claim. That second fixture and
+// its pin file are gone.
 //
 // Licensed under Apache-2.0. See LICENSE.
 
@@ -29,9 +27,9 @@ import { project } from '../src/project.js'
 import { problems } from '../src/wellformed.js'
 
 const here = dirname(fileURLToPath(import.meta.url))
-const fixture = join(here, 'fixtures', 'examples-unreleased.json')
+const fixture = join(here, 'fixtures', 'examples.json')
 const suite = JSON.parse(readFileSync(fixture, 'utf8'))
-const from = readFileSync(join(here, 'fixtures', 'UNRELEASED_FROM.txt'), 'utf8').trim()
+const from = readFileSync(join(here, 'fixtures', 'EXAMPLES_FROM.txt'), 'utf8').trim()
 const at = /^[0-9a-f]{40}$/.test(from) ? from.slice(0, 8) : from
 
 // A suite that pins nothing is worse than no suite: it reports green over zero
